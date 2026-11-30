@@ -1,6 +1,6 @@
 {
   "slug": "bundesliga",
-  "updatedAt": "2026-11-02",
+  "updatedAt": "2026-11-30",
   "clubs": {
     "122": {
       "qid": "Q104770",
@@ -749,6 +749,12 @@
     "7911": {
       "qid": "Q22707",
       "name": "TSG Hoffenheim",
+      "total": 0,
+      "trophies": []
+    },
+    "10388": {
+      "qid": "Q692691",
+      "name": "SV Elversberg",
       "total": 0,
       "trophies": []
     },
