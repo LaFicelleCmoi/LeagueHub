@@ -781,13 +781,23 @@ function calendarFixture(teamId: string, started: ReadonlySet<string>): TeamFixt
   return null;
 }
 
+/**
+ * Année de la saison en cours au sens d'ESPN (2026 pour 2026-27) : les saisons démarrent en juillet.
+ * ESPN ne renvoie plus les matchs déjà joués d'un club si la saison n'est pas précisée.
+ */
+function currentSeasonYear(now: Date = new Date()): number {
+  const [year, month] = dayKey(now).split("-").map(Number);
+  return month >= 7 ? year : year - 1;
+}
+
 /** Forme d'un club (derniers matchs officiels, toutes compétitions), match en cours et prochain match. */
 export async function getTeamForm(teamId: string, league: League, count = 5): Promise<TeamForm | null> {
   const schedule = `/site/v2/sports/soccer/all/teams/${teamId}/schedule`;
   // Copies en mémoire de courte durée : un score ou un résultat doit apparaître pendant le match,
   // pas une heure plus tard.
+  const seasonYear = currentSeasonYear();
   const [current, fixtures, recent] = await Promise.all([
-    espnFetch<EspnScheduleResponse>(schedule, { memoryTtl: MEMORY_TTL.team }),
+    espnFetch<EspnScheduleResponse>(schedule, { memoryTtl: MEMORY_TTL.team, params: { season: seasonYear } }),
     // Le calendrier à venir est un bonus : s'il manque, la forme du club s'affiche quand même.
     espnFetch<EspnScheduleResponse>(schedule, { memoryTtl: MEMORY_TTL.team, params: { fixture: "true" } }).catch(
       () => null,
@@ -822,10 +832,9 @@ export async function getTeamForm(teamId: string, league: League, count = 5): Pr
   // En début de saison, on complète avec la fin de la saison précédente, toutes compétitions
   // confondues (indispensable pour un club promu, absent du championnat la saison passée).
   if (new Set(results.map((result) => result.id)).size < count) {
-    const year = current.season?.year ?? new Date().getFullYear();
-    const previous = await espnFetch<EspnScheduleResponse>(`/site/v2/sports/soccer/all/teams/${teamId}/schedule`, {
+    const previous = await espnFetch<EspnScheduleResponse>(schedule, {
       revalidate: REVALIDATE.previousSeason,
-      params: { season: year - 1 },
+      params: { season: seasonYear - 1 },
     });
     results = [...toTeamResults(previous, teamId), ...results];
   }
@@ -927,7 +936,10 @@ function seasonMatchFromCalendar(slug: CalendarKey, teamId: string): ClubSeasonM
 export async function getClubSeason(teamId: string, league: League): Promise<ClubSeasonMatch[]> {
   const schedule = `/site/v2/sports/soccer/all/teams/${teamId}/schedule`;
   const [current, fixtures] = await Promise.all([
-    espnFetch<EspnScheduleResponse>(schedule, { memoryTtl: MEMORY_TTL.team }).catch(() => null),
+    espnFetch<EspnScheduleResponse>(schedule, {
+      memoryTtl: MEMORY_TTL.team,
+      params: { season: currentSeasonYear() },
+    }).catch(() => null),
     espnFetch<EspnScheduleResponse>(schedule, { memoryTtl: MEMORY_TTL.team, params: { fixture: "true" } }).catch(
       () => null,
     ),
