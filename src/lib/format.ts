@@ -33,8 +33,16 @@ const keyFormatter = new Intl.DateTimeFormat("en-CA", {
 
 type DateInput = string | Date;
 
+/** Formate une date en écrivant le premier du mois « 1er », comme en français. */
+function formatWithOrdinal(formatter: Intl.DateTimeFormat, date: DateInput): string {
+  return formatter
+    .formatToParts(new Date(date))
+    .map((part) => (part.type === "day" && part.value === "1" ? "1er" : part.value))
+    .join("");
+}
+
 export function formatDay(date: DateInput): string {
-  const label = dayFormatter.format(new Date(date));
+  const label = formatWithOrdinal(dayFormatter, date);
   return label.charAt(0).toUpperCase() + label.slice(1);
 }
 
@@ -43,7 +51,7 @@ export function formatTime(date: DateInput): string {
 }
 
 export function formatDateTime(date: DateInput): string {
-  return dateTimeFormatter.format(new Date(date));
+  return formatWithOrdinal(dateTimeFormatter, date);
 }
 
 /** Clé « AAAA-MM-JJ » du jour, en heure de Paris. */
