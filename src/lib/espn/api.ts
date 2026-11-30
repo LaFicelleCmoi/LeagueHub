@@ -11,6 +11,7 @@ import {
 } from "@/lib/calendar";
 import { DIRECT_COMPETITIONS, type DirectCompetition, type EuropeanCompetition } from "@/lib/competitions";
 import { buildRounds, CUP_CALENDARS } from "@/lib/cup-calendar";
+import { getFootballDataScorers, getFootballDataStandings } from "@/lib/football-data/api";
 import { frenchDateRange, legLabel, roundKey, roundLabel, type Cup } from "@/lib/cups";
 import { addDays, dayKey, espnDate, formatTime } from "@/lib/format";
 import { CUPS } from "@/lib/cups";
@@ -121,7 +122,21 @@ function toZone(description: string | undefined): Zone | null {
   return { label: description, tone: "other", qualifying };
 }
 
+/**
+ * Classement : chiffres de football-data.org quand le championnat y est couvert, sinon ESPN.
+ * ESPN fournit toujours les équipes (identifiants, logos) et les zones européennes.
+ */
 export async function getStandings(league: League): Promise<Standings> {
+  const espn = await getEspnStandings(league);
+  try {
+    return (await getFootballDataStandings(league, espn)) ?? espn;
+  } catch (error) {
+    console.warn(`Classement football-data.org indisponible (${league.slug}) :`, error);
+    return espn;
+  }
+}
+
+async function getEspnStandings(league: League): Promise<Standings> {
   const data = await espnFetch<EspnStandingsResponse>(`/v2/sports/soccer/${league.espnCode}/standings`, {
     revalidate: REVALIDATE.standings,
   });
@@ -391,7 +406,50 @@ export async function getLiveMatches(league: League): Promise<Match[]> {
 
 // --- Buteurs et passeurs ---
 
+/** Buteurs de football-data.org quand le championnat y est couvert ; passeurs (et secours) ESPN. */
 export async function getLeaders(league: League, limit = 20): Promise<Leaders> {
+  const [espn, goals] = await Promise.all([
+    getEspnLeaders(league, limit),
+    getStandings(league)
+      .then((standings) => getFootballDataScorers(league, standings.rows.map((row) => row.team), limit))
+      .catch((error) => {
+        console.warn(`Buteurs football-data.org indisponibles (${league.slug}) :`, error);
+        return null;
+      }),
+  ]);
+  if (!goals) return espn;
+
+  // football-data.org sous-compte parfois les matchs joués (notamment en Championship) :
+  // ceux d'ESPN priment pour chaque joueur présent dans ses classements.
+  const appearances = new Map(
+    [...espn.goals, ...espn.assists].map((leader) => [playerKey(leader.player, leader.team), leader.appearances]),
+  );
+  return {
+    ...espn,
+    goals: goals.map((leader) => ({
+      ...leader,
+      appearances: appearances.get(playerKey(leader.player, leader.team)) ?? leader.appearances,
+    })),
+  };
+}
+
+/** Clé « club + nom de famille » d'un joueur, insensible aux accents et aux prénoms abrégés. */
+function playerKey(player: string, team: Team | null): string {
+  const surname = player
+    .toLowerCase()
+    .replace(/[ðđ]/g, "d")
+    .replace(/ø/g, "o")
+    .replace(/æ/g, "ae")
+    .replace(/ß/g, "ss")
+    .replace(/ł/g, "l")
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .split(/\s+/)
+    .at(-1);
+  return `${team?.id ?? ""}:${surname}`;
+}
+
+async function getEspnLeaders(league: League, limit: number): Promise<Leaders> {
   const data = await espnFetch<EspnStatisticsResponse>(soccer(league, "statistics"), {
     revalidate: REVALIDATE.leaders,
   });
