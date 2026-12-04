@@ -88,7 +88,7 @@
     {"id":"401912252","date":"2027-01-13T20:00Z","home":"103","away":"4007","venue":"San Siro","round":"round-of-16","leg":null},
     {"id":"401912239","date":"2027-01-26T20:00Z","home":"105","away":"118","venue":"New Balance Arena","round":"round-of-16","leg":null},
     {"id":"401912254","date":"2027-02-03T20:00Z","home":"131556","away":"131554","venue":null,"round":"quarterfinals","leg":null},
-    {"id":"401912259","date":"2027-02-03T20:00Z","home":"131556","away":"131554","venue":null,"round":"quarterfinals","leg":null},
+    {"id":"401912259","date":"2027-02-03T20:00Z","home":"131556","away":"111","venue":null,"round":"quarterfinals","leg":null},
     {"id":"401912498","date":"2027-02-03T20:00Z","home":"110","away":"131554","venue":null,"round":"quarterfinals","leg":null},
     {"id":"401912499","date":"2027-02-03T20:00Z","home":"131556","away":"4050","venue":null,"round":"quarterfinals","leg":null},
     {"id":"401912253","date":"2027-03-03T20:00Z","home":"131556","away":"131554","venue":null,"round":"semifinals","leg":1},
