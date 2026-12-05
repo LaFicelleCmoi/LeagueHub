@@ -41,7 +41,7 @@
     "353": {"name":"Northampton Town","shortName":"Northampton","abbreviation":"NHT","logo":"https://a.espncdn.com/i/teamlogos/soccer/500/353.png","color":"#8e003b"},
     "375": {"name":"Leicester City","shortName":"Leicester","abbreviation":"LEI","logo":"https://a.espncdn.com/i/teamlogos/soccer/500/375.png","color":"#0202fb"},
     "386": {"name":"Grimsby Town","shortName":"Grimsby","abbreviation":"GRI","logo":"https://a.espncdn.com/i/teamlogos/soccer/500/386.png","color":"#1a1a1a"},
-    "387": {"name":"Bradford City","shortName":"Bradford","abbreviation":"BRD","logo":"https://a.espncdn.com/i/teamlogos/soccer/500/387.png","color":"#890000"},
+    "387": {"name":"Bradford City","shortName":"Bradford","abbreviation":"BRA","logo":"https://a.espncdn.com/i/teamlogos/soccer/500/387.png","color":"#890000"},
     "389": {"name":"Gillingham","shortName":"Gillingham","abbreviation":"GIL","logo":"https://a.espncdn.com/i/teamlogos/soccer/500/389.png","color":"#000099"},
     "390": {"name":"Milton Keynes Dons","shortName":"MK Dons","abbreviation":"MKD","logo":"https://a.espncdn.com/i/teamlogos/soccer/500/390.png","color":"#ff4f00"},
     "396": {"name":"Crewe Alexandra","shortName":"Crewe","abbreviation":"CAX","logo":"https://a.espncdn.com/i/teamlogos/soccer/500/396.png","color":"#c8142f"},
@@ -82,7 +82,7 @@
     "132415": {"name":"AFC Rushden & Diamonds","shortName":"AFC Rushden","abbreviation":"AFC","logo":"","color":"#000000"},
     "132948": {"name":"Plymouth Parkway","shortName":"Plymouth","abbreviation":"PLY","logo":"","color":"#000000"},
     "133366": {"name":"Sholing","shortName":"Sholing","abbreviation":"SHO","logo":"","color":"#000000"},
-    "133370": {"name":"Wimborne Town","shortName":"Wimborne","abbreviation":"WIM","logo":"","color":"#000000"}
+    "133370": {"name":"Wimborne Town","shortName":"Wimborne","abbreviation":"WBT","logo":"","color":"#000000"}
   },
   "matches": [
     {"id":"401931085","date":"2026-11-06T19:30Z","home":"308","away":"351","venue":"Memorial Stadium","round":"first-round","leg":null},
