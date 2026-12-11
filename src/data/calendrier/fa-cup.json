@@ -211,7 +211,6 @@
     {"id":"401939115","date":"2027-01-09T15:00Z","home":"366","away":"369","venue":"Stadium of Light","round":"third-round","leg":null},
     {"id":"401939116","date":"2027-01-09T15:00Z","home":"280","away":"315","venue":"The Hive Stadium","round":"third-round","leg":null},
     {"id":"401939117","date":"2027-01-09T15:00Z","home":"381","away":"374","venue":"Carrow Road","round":"third-round","leg":null},
-    {"id":"401939118","date":"2027-01-09T15:00Z","home":"365","away":"361","venue":"Ewood Park","round":"third-round","leg":null},
     {"id":"401939119","date":"2027-01-09T15:00Z","home":"375","away":"350","venue":"King Power Stadium","round":"third-round","leg":null},
     {"id":"401939120","date":"2027-01-09T15:00Z","home":"302","away":"392","venue":"The Croud Meadow","round":"third-round","leg":null},
     {"id":"401939121","date":"2027-01-09T15:00Z","home":"376","away":"391","venue":"St. Mary's Stadium","round":"third-round","leg":null},
@@ -220,6 +219,7 @@
     {"id":"401939124","date":"2027-01-09T15:00Z","home":"372","away":"402","venue":"The Valley","round":"third-round","leg":null},
     {"id":"401939125","date":"2027-01-09T15:00Z","home":"390","away":"347","venue":"Stadium MK","round":"third-round","leg":null},
     {"id":"401939126","date":"2027-01-09T15:00Z","home":"387","away":"359","venue":"Valley Parade","round":"third-round","leg":null},
-    {"id":"401939127","date":"2027-01-09T15:00Z","home":"383","away":"336","venue":"The Hawthorns","round":"third-round","leg":null}
+    {"id":"401939127","date":"2027-01-09T15:00Z","home":"383","away":"336","venue":"The Hawthorns","round":"third-round","leg":null},
+    {"id":"401939118","date":"2027-01-11T19:30Z","home":"365","away":"361","venue":"Ewood Park","round":"third-round","leg":null}
   ]
 }
