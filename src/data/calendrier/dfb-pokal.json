@@ -124,6 +124,10 @@
     {"id":"401932917","date":"2026-12-02T17:00Z","home":"130","away":"126","venue":"Fritz-Walter Stadion","round":"round-of-16","leg":null},
     {"id":"401932936","date":"2026-12-02T17:00Z","home":"131","away":"11420","venue":"BayArena","round":"round-of-16","leg":null},
     {"id":"401932916","date":"2026-12-02T19:45Z","home":"125","away":"124","venue":"Deutsche Bank Park","round":"round-of-16","leg":null},
-    {"id":"401932918","date":"2026-12-02T19:45Z","home":"121","away":"3841","venue":"Vonovia Ruhrstadion","round":"round-of-16","leg":null}
+    {"id":"401932918","date":"2026-12-02T19:45Z","home":"121","away":"3841","venue":"Vonovia Ruhrstadion","round":"round-of-16","leg":null},
+    {"id":"401942272","date":"2027-02-02T20:00Z","home":"125","away":"126","venue":"Deutsche Bank Park","round":"quarterfinals","leg":null},
+    {"id":"401942285","date":"2027-02-02T20:00Z","home":"3841","away":"132","venue":"WWK Arena","round":"quarterfinals","leg":null},
+    {"id":"401942286","date":"2027-02-02T20:00Z","home":"7884","away":"134","venue":"Holstein-Stadion","round":"quarterfinals","leg":null},
+    {"id":"401942293","date":"2027-02-02T20:00Z","home":"3812","away":"11420","venue":"Merck-Stadion am Böllenfalltor","round":"quarterfinals","leg":null}
   ]
 }
