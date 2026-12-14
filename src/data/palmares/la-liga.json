@@ -1,6 +1,6 @@
 {
   "slug": "la-liga",
-  "updatedAt": "2026-10-29",
+  "updatedAt": "2026-12-14",
   "clubs": {
     "83": {
       "qid": "Q3091261",
@@ -511,14 +511,15 @@
     "87": {
       "qid": "Q12236",
       "name": "Racing Santander",
-      "total": 3,
+      "total": 4,
       "trophies": [
         {
           "key": "deuxieme-division",
           "label": "Championnat d'Espagne de D2",
-          "count": 1,
+          "count": 2,
           "years": [
-            "1960"
+            "1960",
+            "2026"
           ],
           "scope": "national"
         },
