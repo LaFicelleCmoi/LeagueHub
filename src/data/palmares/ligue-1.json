@@ -1,11 +1,11 @@
 {
   "slug": "ligue-1",
-  "updatedAt": "2026-10-29",
+  "updatedAt": "2026-12-14",
   "clubs": {
     "160": {
       "qid": "Q483020",
       "name": "Paris Saint-Germain",
-      "total": 44,
+      "total": 45,
       "trophies": [
         {
           "key": "coupe",
@@ -34,7 +34,7 @@
         {
           "key": "championnat",
           "label": "Championnat de France",
-          "count": 13,
+          "count": 14,
           "years": [
             "1986",
             "1994",
@@ -48,6 +48,7 @@
             "2022",
             "2023",
             "2024",
+            "2025",
             "2026"
           ],
           "scope": "national"
@@ -881,7 +882,7 @@
     "6851": {
       "qid": "Q483020",
       "name": "Paris FC",
-      "total": 44,
+      "total": 45,
       "trophies": [
         {
           "key": "coupe",
@@ -910,7 +911,7 @@
         {
           "key": "championnat",
           "label": "Championnat de France",
-          "count": 13,
+          "count": 14,
           "years": [
             "1986",
             "1994",
@@ -924,6 +925,7 @@
             "2022",
             "2023",
             "2024",
+            "2025",
             "2026"
           ],
           "scope": "national"
