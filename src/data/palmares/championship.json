@@ -1,6 +1,6 @@
 {
   "slug": "championship",
-  "updatedAt": "2026-11-02",
+  "updatedAt": "2026-12-14",
   "clubs": {
     "314": {
       "qid": "Q18519",
@@ -422,7 +422,7 @@
     "358": {
       "qid": "Q19451",
       "name": "Bolton Wanderers",
-      "total": 9,
+      "total": 10,
       "trophies": [
         {
           "key": "coupe",
@@ -462,6 +462,15 @@
           "count": 1,
           "years": [
             "2023"
+          ],
+          "scope": "autre"
+        },
+        {
+          "key": "autre:Q2605489",
+          "label": "Premier League Asia Trophy",
+          "count": 1,
+          "years": [
+            "2005"
           ],
           "scope": "autre"
         }
