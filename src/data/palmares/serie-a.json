@@ -1,6 +1,6 @@
 {
   "slug": "serie-a",
-  "updatedAt": "2026-10-29",
+  "updatedAt": "2026-12-14",
   "clubs": {
     "103": {
       "qid": "Q1543",
@@ -284,7 +284,7 @@
     "107": {
       "qid": "Q1893",
       "name": "Bologna",
-      "total": 13,
+      "total": 14,
       "trophies": [
         {
           "key": "championnat",
@@ -302,22 +302,23 @@
           "scope": "national"
         },
         {
+          "key": "coupe",
+          "label": "Coupe d'Italie",
+          "count": 3,
+          "years": [
+            "1970",
+            "1974",
+            "2025"
+          ],
+          "scope": "national"
+        },
+        {
           "key": "deuxieme-division",
           "label": "Championnat d'Italie de D2",
           "count": 2,
           "years": [
             "1988",
             "1996"
-          ],
-          "scope": "national"
-        },
-        {
-          "key": "coupe",
-          "label": "Coupe d'Italie",
-          "count": 2,
-          "years": [
-            "1970",
-            "1974"
           ],
           "scope": "national"
         },
