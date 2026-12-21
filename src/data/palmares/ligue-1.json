@@ -1,11 +1,11 @@
 {
   "slug": "ligue-1",
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-21",
   "clubs": {
     "160": {
       "qid": "Q483020",
       "name": "Paris Saint-Germain",
-      "total": 45,
+      "total": 46,
       "trophies": [
         {
           "key": "coupe",
@@ -104,6 +104,15 @@
           "count": 1,
           "years": [
             "1991"
+          ],
+          "scope": "autre"
+        },
+        {
+          "key": "autre:Q116796566",
+          "label": "Coupe intercontinentale de la FIFA",
+          "count": 1,
+          "years": [
+            "2026"
           ],
           "scope": "autre"
         },
@@ -882,7 +891,7 @@
     "6851": {
       "qid": "Q483020",
       "name": "Paris FC",
-      "total": 45,
+      "total": 46,
       "trophies": [
         {
           "key": "coupe",
@@ -981,6 +990,15 @@
           "count": 1,
           "years": [
             "1991"
+          ],
+          "scope": "autre"
+        },
+        {
+          "key": "autre:Q116796566",
+          "label": "Coupe intercontinentale de la FIFA",
+          "count": 1,
+          "years": [
+            "2026"
           ],
           "scope": "autre"
         },
