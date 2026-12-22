@@ -251,13 +251,13 @@
     {"id":"401938073","date":"2026-12-17T18:00Z","home":"20179","away":"245","venue":"Estadi Nacional d'Andorra","round":"round-of-32","leg":null},
     {"id":"401938070","date":"2026-12-17T20:00Z","home":"3747","away":"93","venue":"Nuevo Estadio de Los Cármenes","round":"round-of-32","leg":null},
     {"id":"401938083","date":"2026-12-17T20:00Z","home":"22439","away":"86","venue":"Municipal Adolfo Suárez","round":"round-of-32","leg":null},
+    {"id":"401945503","date":"2027-01-05T20:00Z","home":"9028","away":"1068","venue":"Cerro del Espino","round":"round-of-16","leg":null},
+    {"id":"401945483","date":"2027-01-06T15:30Z","home":"9449","away":"89","venue":"Estadio El Maulí","round":"round-of-16","leg":null},
+    {"id":"401945484","date":"2027-01-06T17:45Z","home":"93","away":"90","venue":"San Mamés","round":"round-of-16","leg":null},
     {"id":"401945482","date":"2027-01-06T20:00Z","home":"21290","away":"86","venue":"Camp Municipal de Futbol Nou Sardenya","round":"round-of-16","leg":null},
-    {"id":"401945483","date":"2027-01-06T20:00Z","home":"9449","away":"89","venue":"Estadio El Maulí","round":"round-of-16","leg":null},
-    {"id":"401945484","date":"2027-01-06T20:00Z","home":"93","away":"90","venue":"San Mamés","round":"round-of-16","leg":null},
-    {"id":"401945485","date":"2027-01-06T20:00Z","home":"4438","away":"244","venue":"Nou Estadi Castalia","round":"round-of-16","leg":null},
-    {"id":"401945486","date":"2027-01-06T20:00Z","home":"245","away":"243","venue":"Estadio Heliodoro Rodríguez López","round":"round-of-16","leg":null},
-    {"id":"401945503","date":"2027-01-06T20:00Z","home":"9028","away":"1068","venue":"Cerro del Espino","round":"round-of-16","leg":null},
-    {"id":"401945504","date":"2027-01-06T20:00Z","home":"3788","away":"83","venue":"Estadio El Molinón-Enrique Castro \"Quini\"","round":"round-of-16","leg":null},
-    {"id":"401945505","date":"2027-01-06T20:00Z","home":"94","away":"96","venue":"Mestalla Stadium","round":"round-of-16","leg":null}
+    {"id":"401945485","date":"2027-01-07T18:00Z","home":"4438","away":"244","venue":"Nou Estadi Castalia","round":"round-of-16","leg":null},
+    {"id":"401945486","date":"2027-01-07T19:00Z","home":"245","away":"243","venue":"Estadio Heliodoro Rodríguez López","round":"round-of-16","leg":null},
+    {"id":"401945504","date":"2027-01-07T20:00Z","home":"3788","away":"83","venue":"Estadio El Molinón-Enrique Castro \"Quini\"","round":"round-of-16","leg":null},
+    {"id":"401945505","date":"2027-01-07T20:00Z","home":"94","away":"96","venue":"Mestalla Stadium","round":"round-of-16","leg":null}
   ]
 }
