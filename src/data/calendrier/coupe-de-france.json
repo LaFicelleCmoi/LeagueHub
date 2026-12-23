@@ -375,10 +375,10 @@
     {"id":"401937578","date":"2026-12-20T16:30Z","home":"18400","away":"7718","venue":"Stade Robert Bobin","round":"round-of-64","leg":null},
     {"id":"401937583","date":"2026-12-20T16:30Z","home":"134101","away":"18064","venue":"Stade Gaston Bonnet","round":"round-of-64","leg":null},
     {"id":"401937580","date":"2026-12-20T20:00Z","home":"175","away":"134129","venue":"Stade Bollaert-Delelis","round":"round-of-64","leg":null},
+    {"id":"401947475","date":"2027-01-08T19:45Z","home":"7730","away":"274","venue":"Stade des Antonins","round":"round-of-32","leg":null},
     {"id":"401947461","date":"2027-01-08T20:00Z","home":"17623","away":"167","venue":null,"round":"round-of-32","leg":null},
     {"id":"401947453","date":"2027-01-09T14:00Z","home":"180","away":"3236","venue":"Stade de la Meinau","round":"round-of-32","leg":null},
     {"id":"401947455","date":"2027-01-09T14:00Z","home":"17621","away":"18066","venue":null,"round":"round-of-32","leg":null},
-    {"id":"401947475","date":"2027-01-09T14:00Z","home":"7730","away":"274","venue":"Stade des Antonins","round":"round-of-32","leg":null},
     {"id":"401947454","date":"2027-01-09T17:00Z","home":"175","away":"172","venue":"Stade Bollaert-Delelis","round":"round-of-32","leg":null},
     {"id":"401947457","date":"2027-01-09T17:00Z","home":"166","away":"170","venue":"Decathlon Arena - Stade Pierre-Mauroy","round":"round-of-32","leg":null},
     {"id":"401947458","date":"2027-01-09T17:00Z","home":"18064","away":"178","venue":"Stade Leo Lagrange","round":"round-of-32","leg":null},
@@ -388,7 +388,7 @@
     {"id":"401947460","date":"2027-01-09T20:00Z","home":"131556","away":"2697","venue":null,"round":"round-of-32","leg":null},
     {"id":"401947456","date":"2027-01-10T14:00Z","home":"19386","away":"272","venue":"Stade du Grand Clos","round":"round-of-32","leg":null},
     {"id":"401947473","date":"2027-01-10T14:00Z","home":"7733","away":"2502","venue":"Stade Didier-Deschamps","round":"round-of-32","leg":null},
-    {"id":"401947474","date":"2027-01-10T14:00Z","home":"134085","away":"273","venue":null,"round":"round-of-32","leg":null},
+    {"id":"401947474","date":"2027-01-10T14:00Z","home":"273","away":"134085","venue":"Stade du Moustoir - Yves Allainmat","round":"round-of-32","leg":null},
     {"id":"401947476","date":"2027-01-10T14:00Z","home":"11880","away":"174","venue":"Stade Walter Luzi","round":"round-of-32","leg":null},
     {"id":"401947472","date":"2027-01-10T20:10Z","home":"21303","away":"176","venue":"Stade Robert Sayer","round":"round-of-32","leg":null}
   ]
